@@ -1,0 +1,35 @@
+model:
+  hidden_dim: 64
+  num_heads: 4
+  num_layers: 2
+  dropout: 0.3
+  embedding_dim: 32
+
+training:
+  lr: 0.005
+  epochs: 200
+  pos_weight_auto: true
+
+data:
+  num_users: 50
+  num_campaigns: 5
+  touchpoints_per_user_min: 3
+  touchpoints_per_user_max: 8
+  conversion_rate: 0.30
+
+channels:
+  - name: "Webinar"
+    id: 0
+    color: "#6366f1"
+  - name: "Email Drip"
+    id: 1
+    color: "#8b5cf6"
+  - name: "WhatsApp Nudge"
+    id: 2
+    color: "#06b6d4"
+  - name: "LinkedIn Article"
+    id: 3
+    color: "#10b981"
+  - name: "Display Ad"
+    id: 4
+    color: "#f59e0b"
